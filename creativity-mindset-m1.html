@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Mindset — Module 1 | Revision Notes</title>
+<style>
+:root {
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --border: #e7e5e4;
+  --text: #1c1917;
+  --text-soft: #57534e;
+  --text-mute: #78716c;
+  --accent: #0f172a;
+  --accent-soft: #f1f5f9;
+  --highlight: #fef3c7;
+  --shadow: 0 1px 2px rgba(0,0,0,0.04), 0 1px 3px rgba(0,0,0,0.06);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Header */
+.header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(8px);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: -0.01em;
+}
+
+.logo span { color: var(--text-mute); font-weight: 500; }
+
+.nav-btns { display: flex; gap: 8px; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn:hover { background: var(--accent-soft); border-color: var(--text-mute); }
+.btn-primary { background: var(--accent); color: white; border-color: var(--accent); }
+.btn-primary:hover { background: #1e293b; }
+
+/* Breadcrumb */
+.breadcrumb {
+  padding: 20px 0 8px;
+  font-size: 13px;
+  color: var(--text-mute);
+}
+
+.breadcrumb a {
+  color: var(--text-mute);
+  text-decoration: none;
+  padding: 4px 0;
+}
+
+.breadcrumb a:hover { color: var(--text); }
+.breadcrumb-sep { margin: 0 8px; }
+
+/* Page head */
+.page-head {
+  padding: 24px 0 40px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 40px;
+}
+
+.page-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-mute);
+  margin-bottom: 12px;
+}
+
+.page-title {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.page-desc {
+  font-size: 16px;
+  color: var(--text-soft);
+  max-width: 640px;
+}
+
+.page-meta {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--text-mute);
+}
+
+.page-meta span { display: inline-flex; align-items: center; gap: 6px; }
+
+/* Section */
+.section {
+  margin-bottom: 56px;
+}
+
+.section-head {
+  margin-bottom: 20px;
+}
+
+.section-num {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-mute);
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Card grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  transition: border-color 0.15s;
+}
+
+.card:hover { border-color: var(--text-mute); }
+
+.card-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  letter-spacing: -0.005em;
+}
+
+.card-text {
+  font-size: 14px;
+  color: var(--text-soft);
+  line-height: 1.55;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card li {
+  font-size: 14px;
+  color: var(--text-soft);
+  padding: 4px 0 4px 16px;
+  position: relative;
+  line-height: 1.5;
+}
+
+.card li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: var(--text-mute);
+  font-weight: 600;
+}
+
+.card-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-mute);
+  margin-bottom: 8px;
+}
+
+/* Takeaway card */
+.takeaway {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  color: white;
+  border: none;
+}
+
+.takeaway .card-title { color: white; }
+.takeaway .card-text { color: #cbd5e1; }
+.takeaway .card-tag { color: #94a3b8; }
+
+/* Highlight */
+.hl {
+  background: var(--highlight);
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* Table */
+.table-card {
+  grid-column: 1 / -1;
+  padding: 0;
+  overflow: hidden;
+}
+
+.table-card table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table-card th {
+  background: var(--accent-soft);
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+
+.table-card td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-soft);
+}
+
+.table-card tr:last-child td { border-bottom: none; }
+
+/* Footer */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 0;
+  margin-top: 64px;
+  font-size: 13px;
+  color: var(--text-mute);
+  text-align: center;
+}
+
+.footer a { color: var(--text); text-decoration: none; }
+
+@media (max-width: 640px) {
+  .page-title { font-size: 28px; }
+  .section-title { font-size: 19px; }
+  .card-grid { grid-template-columns: 1fr; }
+  .nav-btns .btn:not(.btn-primary) { display: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">DBE Notes <span>· IIM Bangalore</span></div>
+    <div class="nav-btns">
+      <a href="index.html" class="btn">Home</a>
+      <a href="creative-mindset.html" class="btn">Course</a>
+      <a href="creative-mindset-m1-full.html" class="btn btn-primary">Full Notes</a>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+
+  <nav class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span class="breadcrumb-sep">/</span>
+    <a href="creative-mindset.html">Creative Mindset</a>
+    <span class="breadcrumb-sep">/</span>
+    <span>Module 1 — Revision</span>
+  </nav>
+
+  <div class="page-head">
+    <div class="page-tag">Module 1 · Revision Notes</div>
+    <h1 class="page-title">Creative Mindset for Innovation & Imagination</h1>
+    <p class="page-desc">A short, exam-focused revision sheet covering all key concepts, frameworks, and one-line takeaways from Module 1.</p>
+    <div class="page-meta">
+      <span>10 sections</span>
+      <span>·</span>
+      <span>Quick revision</span>
+      <span>·</span>
+      <span>Dr. Pavan Soni</span>
+    </div>
+  </div>
+
+  <!-- SECTION 1: KEY CONCEPTS -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">SECTION 01</div>
+      <h2 class="section-title">Key Concepts</h2>
+    </div>
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-tag">Definition</div>
+        <div class="card-title">Creativity</div>
+        <div class="card-text">Generating ideas that are <span class="hl">new + useful</span>. Two conditions: novelty & utility.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Definition</div>
+        <div class="card-title">Innovation</div>
+        <div class="card-text">Implementing ideas in a commercial setting. Creativity = generate; Innovation = implement.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Why Now?</div>
+        <div class="card-title">4 Reasons Creativity Matters</div>
+        <ul>
+          <li>Rapidity of change</li>
+          <li>Abundance of opportunities</li>
+          <li>Pervasiveness of technology</li>
+          <li>Complexity of problems</li>
+        </ul>
+      </div>
+
+      <div class="card takeaway">
+        <div class="card-tag">Takeaway</div>
+        <div class="card-title">Don't seek jobs — create them</div>
+        <div class="card-text">Jobs are scarce due to tech asymmetry. Become a job creator, not a job seeker.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 2: CREATIVITY & ENTREPRENEURSHIP -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">SECTION 02</div>
+      <h2 class="section-title">Creativity & Entrepreneurship</h2>
+    </div>
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-tag">Formula</div>
+        <div class="card-title">Entrepreneurship</div>
+        <div class="card-text"><span class="hl">Opportunity + Capability</span>. Both require creativity to identify and develop.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Framework</div>
+        <div class="card-title">5 Mindsets (Christensen)</div>
+        <ul>
+          <li>Questioning</li>
+          <li>Observing</li>
+          <li>Experimenting</li>
+          <li>Networking</li>
+          <li>Associating</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Networks</div>
+        <div class="card-title">Personal vs Professional</div>
+        <ul>
+          <li>Personal: small & deep (5 max)</li>
+          <li>Professional: wide & shallow (100+)</li>
+          <li>Don't mix the two</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Insight</div>
+        <div class="card-title">Definition by Combination</div>
+        <div class="card-text">Combining the <span class="hl">old in new form</span> & new in old form. Like 7 swaras → infinite music.</div>
+      </div>
+
+      <div class="card takeaway">
+        <div class="card-tag">Takeaway</div>
+        <div class="card-title">Mind of a child in body of an adult</div>
+        <div class="card-text">Keep questioning. Stay curious without inhibition.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 3: MYTHS (FAQ) -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">SECTION 03</div>
+      <h2 class="section-title">Myths About Creativity (FAQ)</h2>
+    </div>
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-title">Born or made?</div>
+        <div class="card-text">Creativity is a <span class="hl">skill</span>. We're all born with it; few hone it.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Genetic?</div>
+        <div class="card-text">Nurture wins over nature. Environment > genes (Flynn Effect: IQ ↑, creativity ↓).</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Art or Science?</div>
+        <div class="card-text">All art is science. Science → Art → Magic.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Can it be taught?</div>
+        <div class="card-text">Even if not taught, it can be <span class="hl">learned</span>. Teacher = sun, student = plant.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Role of passion?</div>
+        <div class="card-text">Passion = what you don't get tired doing. Drives you when going gets tough.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Personality?</div>
+        <div class="card-text">Both introverts & extroverts can be creative. Don't force being someone else.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Marks matter?</div>
+        <div class="card-text">No. Average B student is happier than A student. Chase competence, not marks.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Comparison?</div>
+        <div class="card-text">Kills creativity. Only valid comparison: <span class="hl">am I better than yesterday?</span></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Intelligence = creativity?</div>
+        <div class="card-text">No direct link. <span class="hl">High IQ + Low inhibitions = creative</span>.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Meditation?</div>
+        <div class="card-text">Yes — centers mind in present, increases attention span, fuels creativity.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Substances?</div>
+        <div class="card-text">Don't increase creativity — only lower inhibitions. Long-term: addiction.</div>
+      </div>
+
+      <div class="card takeaway">
+        <div class="card-tag">Insight</div>
+        <div class="card-title">Late specialization wins</div>
+        <div class="card-text">Federer (12) beat Tiger Woods (4) in greatness. Read Adam Grant's Range.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 4: TECHNOLOGY & CREATIVITY -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">SECTION 04</div>
+      <h2 class="section-title">Technology & Creativity</h2>
+    </div>
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-tag">Lost to Machines</div>
+        <div class="card-title">Labor</div>
+        <div class="card-text">Each generation is physically weaker. Environment doesn't demand strength.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Lost to Machines</div>
+        <div class="card-title">Memory</div>
+        <div class="card-text">Phone numbers, birthdays, even passwords — all outsourced to devices.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Lost to Machines</div>
+        <div class="card-title">Intelligence</div>
+        <div class="card-text">Kasparov vs Deep Blue (1997). IBM Watson now beats humans in complex domains.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Still Human</div>
+        <div class="card-title">Empathy + Creativity</div>
+        <div class="card-text">Empathy understands the problem; creativity solves it.</div>
+      </div>
+
+      <div class="card takeaway">
+        <div class="card-tag">Warning</div>
+        <div class="card-title">We're becoming machines</div>
+        <div class="card-text">While machines become human, humans become machines. Protect empathy & creativity.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 5: THINKING OUTSIDE THE BOX -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">SECTION 05</div>
+      <h2 class="section-title">Thinking Outside the Box</h2>
+    </div>
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-tag">Puzzle 1</div>
+        <div class="card-title">Nine Dots</div>
+        <div class="card-text">Connect 9 dots with 4 lines → must extend lines outside the imaginary box.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Puzzle 2</div>
+        <div class="card-title">The Shovel</div>
+        <div class="card-text">Move only 2 sticks → most ignore the middle stick (treat as sacrosanct).</div>
+      </div>
+
+      <div class="card takeaway">
+        <div class="card-tag">Lesson</div>
+        <div class="card-title">Creativity is a skill</div>
+        <div class="card-text">If your life is in a box (cubicle, home, travel) → you can't think outside it.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 6: CREATIVE MINDSET -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">SECTION 06</div>
+      <h2 class="section-title">Creative Mindset</h2>
+    </div>
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-tag">Attribute 1</div>
+        <div class="card-title">Clear Head</div>
+        <div class="card-text">Prioritize. Ask "Who is NOT my customer?"</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Attribute 2</div>
+        <div class="card-title">Deep Heart</div>
+        <div class="card-text">Empathy is proactive. Sympathy is reactive.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Attribute 3</div>
+        <div class="card-title">Thick Skin</div>
+        <div class="card-text">Creativity is rare due to lack of <span class="hl">courage</span>, not ideas.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Model</div>
+        <div class="card-title">ITC Model (Resilience)</div>
+        <ul>
+          <li>Ignore — 50% (ego stuff)</li>
+          <li>Tolerate — 40% (self-improvement)</li>
+          <li>Confront — 10% (cause &gt; self)</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Chain</div>
+        <div class="card-title">Courage Formula</div>
+        <div class="card-text">Content → Clarity → <span class="hl">Courage</span> → Confidence</div>
+      </div>
+
+      <div class="card takeaway">
+        <div class="card-tag">Takeaway</div>
+        <div class="card-title">Stick to circle of competence</div>
+        <div class="card-text">Buffett's rule. Don't pick needless battles outside your domain.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 7: DRIVERS OF CREATIVITY -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">SECTION 07</div>
+      <h2 class="section-title">Drivers of Creativity</h2>
+    </div>
+    <div class="card-grid">
+
+      <div class="card table-card">
+        <table>
+          <thead>
+            <tr>
+              <th>Driver</th>
+              <th>Logic</th>
+              <th>Example</th>
+              <th>Problem</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Fear</strong></td>
+              <td>I do it otherwise</td>
+              <td>Apollo 13, war</td>
+              <td>Exhausts you</td>
+            </tr>
+            <tr>
+              <td><strong>Greed</strong></td>
+              <td>I do it so that</td>
+              <td>Google, startups</td>
+              <td>Bar keeps resetting</td>
+            </tr>
+            <tr>
+              <td><strong>Duty</strong></td>
+              <td>I must do it</td>
+              <td>ISRO scientists</td>
+              <td>Rarely beyond call</td>
+            </tr>
+            <tr>
+              <td><strong>Love</strong></td>
+              <td>I love doing it</td>
+              <td>Jobs, Bezos, Knight</td>
+              <td>Best driver</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card takeaway">
+        <div class="card-tag">Takeaway</div>
+        <div class="card-title">Love what you do</div>
+        <div class="card-text">Or work towards finding the love you have. Love sustains; fear/greed exhaust.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 8: ZONES & FOCUS -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">SECTION 08</div>
+      <h2 class="section-title">Zones & Focus</h2>
+    </div>
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-tag">Zone</div>
+        <div class="card-title">Zone of Concern</div>
+        <div class="card-text">Things that bother you. Inflated by news, social media, WhatsApp.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Zone</div>
+        <div class="card-title">Zone of Influence</div>
+        <div class="card-text">Things you can actually change. This is where creativity lives.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Strategy</div>
+        <div class="card-title">Right Approach</div>
+        <ul>
+          <li>Shrink concern</li>
+          <li>Expand influence</li>
+          <li>Aim: superimpose both</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">3 Circles</div>
+        <div class="card-title">Where is YOU?</div>
+        <ul>
+          <li>You (charity starts at home)</li>
+          <li>Inner orbit (5 people max)</li>
+          <li>Rest of world (build a wall)</li>
+        </ul>
+      </div>
+
+      <div class="card takeaway">
+        <div class="card-tag">Takeaway</div>
+        <div class="card-title">Da Vinci principle</div>
+        <div class="card-text">Never crossed Italy, mastered 10 fields. Concern = Influence.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 9: PRIORITIZATION -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">SECTION 09</div>
+      <h2 class="section-title">Prioritization</h2>
+    </div>
+    <div class="card-grid">
+
+      <div class="card table-card">
+        <table>
+          <thead>
+            <tr>
+              <th></th>
+              <th>Low Urgency</th>
+              <th>High Urgency</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>High Importance</strong></td>
+              <td>High-Leverage Activities</td>
+              <td>Disciplined Execution</td>
+            </tr>
+            <tr>
+              <td><strong>Low Importance</strong></td>
+              <td>Kill Habits</td>
+              <td>Delegate</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Definition</div>
+        <div class="card-title">Discipline</div>
+        <div class="card-text">When given easy & difficult choice → take the <span class="hl">difficult</span> one.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Properties</div>
+        <div class="card-title">High-Leverage Activity</div>
+        <ul>
+          <li>Compounds over time</li>
+          <li>Creates an asset</li>
+          <li>Not urgent right now</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Examples</div>
+        <div class="card-title">Innovation by Saying No</div>
+        <ul>
+          <li>iPhone — no buttons</li>
+          <li>Mac — no fan/screws</li>
+          <li>Mangalyaan — no booster rockets</li>
+        </ul>
+      </div>
+
+      <div class="card takeaway">
+        <div class="card-tag">Takeaway</div>
+        <div class="card-title">Focus = secret of success</div>
+        <div class="card-text">Bill Gates & Warren Buffett independently wrote the same word.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 10: CULTURE & CREATIVITY -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">SECTION 10</div>
+      <h2 class="section-title">Culture & Creativity</h2>
+    </div>
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-tag">Cities</div>
+        <div class="card-title">What Each City Rewards</div>
+        <ul>
+          <li>Delhi — power</li>
+          <li>Mumbai — money</li>
+          <li>South — language</li>
+          <li>Bangalore — intellect</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Why Bangalore?</div>
+        <div class="card-title">Innovation Capital</div>
+        <ul>
+          <li>Fertile & forgiving</li>
+          <li>Cosmopolitan</li>
+          <li>Scientific temperament</li>
+          <li>IISc, ISRO, IIM-B legacy</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Health</div>
+        <div class="card-title">Body Keeps the Score</div>
+        <div class="card-text">Sleep 8 hrs + 20 min nap. Exercise daily. Body in 20s recovers; in 40s it doesn't.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Habits</div>
+        <div class="card-title">3 Habits for Creativity</div>
+        <ul>
+          <li>Always carry a physical book</li>
+          <li>Write daily</li>
+          <li>Read variety (incl. fiction)</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-tag">Warning</div>
+        <div class="card-title">Social Media = Cigarette</div>
+        <div class="card-text">Same neurochemical circuit. Meta engineers paid 5× more than pharma.</div>
+      </div>
+
+      <div class="card takeaway">
+        <div class="card-tag">Final Takeaway</div>
+        <div class="card-title">You are creative</div>
+        <div class="card-text">Every human is. Creativity = expressing ideas, not just having them.</div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <p>DBE Notes · IIM Bangalore · Creative Mindset Module 1 · <a href="creative-mindset-m1-full.html">View full notes</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 4 — Monopoly | DBE Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body data-page="subjects">
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand-mark">D</span>
+        DBE Notes
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <a href="../../index.html" class="nav-btn" data-nav="home">Home</a>
+        <a href="../../subjects.html" class="nav-btn" data-nav="subjects">Subjects</a>
+        <a href="../../about.html" class="nav-btn" data-nav="about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <button class="icon-btn nav-mobile-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <nav class="nav-mobile" id="mobileNav" aria-label="Mobile navigation">
+      <a href="../../index.html" class="nav-btn" data-nav="home">Home</a>
+      <a href="../../subjects.html" class="nav-btn" data-nav="subjects">Subjects</a>
+      <a href="../../about.html" class="nav-btn" data-nav="about">About</a>
+    </nav>
+  </header>
+
+  <!-- ============ MAIN ============ -->
+  <main>
+    <div class="container">
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html" class="crumb">Home</a>
+        <span class="crumb-sep" aria-hidden="true">›</span>
+        <a href="../../subjects.html" class="crumb">Subjects</a>
+        <span class="crumb-sep" aria-hidden="true">›</span>
+        <a href="../micro-economics.html" class="crumb">Micro-Economics</a>
+        <span class="crumb-sep" aria-hidden="true">›</span>
+        <span class="crumb current" aria-current="page">Module 4</span>
+      </nav>
+
+      <!-- Page Head -->
+      <div class="page-head">
+        <span class="eyebrow">Module 4</span>
+        <h1 class="page-title">Monopoly</h1>
+        <p class="page-sub">
+          Explore markets dominated by a single seller — how monopolies form, how they set profit-maximising prices, the social costs they create, and how price discrimination amplifies their market power.
+        </p>
+      </div>
+
+      <!-- ===== SESSION 1: Introduction to Monopoly ===== -->
+      <section class="section" aria-labelledby="s1-title">
+        <div class="section-head">
+          <h2 class="section-title" id="s1-title">Session 1 — Introduction to Monopoly</h2>
+          <p class="section-sub">What is a monopoly, why do monopolies exist, and what are the causes of market dominance?</p>
+        </div>
+        <div class="card-grid">
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-credits">Definition</span>
+            </div>
+            <h3 class="card-title">What is a Monopoly?</h3>
+            <div class="card-desc">
+              <p>A monopoly is a market structure in which there is only a single seller (producer) of a good or service, with no close substitutes available to consumers.</p>
+              <ul>
+                <li><strong>Single seller:</strong> One firm controls the entire market supply</li>
+                <li><strong>Price maker:</strong> The monopolist sets price — unlike a price taker in perfect competition</li>
+                <li><strong>Downward-sloping demand:</strong> To sell more, the monopolist must lower its price</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-active">Cause 1</span>
+            </div>
+            <h3 class="card-title">Government Regulation — Patents &amp; Copyrights</h3>
+            <div class="card-desc">
+              <p>Governments grant exclusive rights to innovators through patents and copyrights, legally creating monopolies to incentivise research and development.</p>
+              <ul>
+                <li><strong>AbbVie &amp; Humira:</strong> Patent granted 2002; sole producer 2003–2021, earning over $200 billion in revenue</li>
+                <li><strong>Microsoft Windows / Wolfram Mathematica:</strong> Copyrighted software with a single legal seller</li>
+                <li><strong>Indian Railways / HAL / DRDO:</strong> Government-created monopolies in sectors of national importance</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-active">Cause 2</span>
+            </div>
+            <h3 class="card-title">Control of Scarce Resources</h3>
+            <div class="card-desc">
+              <p>A firm that owns or controls a critical scarce input can dominate the market by restricting rivals' access to that resource.</p>
+              <ul>
+                <li><strong>De Beers Diamond Consortium (1888):</strong> Controlled 80–85% of the global diamond market by owning access to key mines</li>
+                <li><strong>SpaceX (de facto monopoly):</strong> Dominates satellite launches due to unmatched capacity; no competitor — including ISRO — comes close</li>
+                <li>Not a full monopoly, but near-monopoly power has the same analytical implications</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-active">Cause 3</span>
+            </div>
+            <h3 class="card-title">Natural Monopoly — Decreasing Average Total Cost</h3>
+            <div class="card-desc">
+              <p>When an industry has very high fixed costs and negligible marginal costs, the average total cost (ATC) falls as output rises, making it impossible for entrants to undercut the incumbent.</p>
+              <ul>
+                <li><strong>Cellular networks:</strong> Huge upfront cost for spectrum and tower infrastructure; marginal cost of adding one more customer is near zero</li>
+                <li><strong>Electricity distribution:</strong> Power plant and grid are costly to build; marginal cost of serving one more consumer is trivial</li>
+                <li>A new entrant producing less output faces a higher ATC (P2 &gt; P1) and cannot break even</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== SESSION 2: Profit Maximisation ===== -->
+      <section class="section" aria-labelledby="s2-title">
+        <div class="section-head">
+          <h2 class="section-title" id="s2-title">Session 2 — Profit-Maximising Quantity &amp; Price</h2>
+          <p class="section-sub">How does a monopolist decide how much to produce and what price to charge?</p>
+        </div>
+        <div class="card-grid">
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-credits">Core Concept</span>
+            </div>
+            <h3 class="card-title">Demand Curve Faced by a Monopolist</h3>
+            <div class="card-desc">
+              <p>Because a monopolist is the sole seller, the market demand curve is identical to the firm's demand curve — it is downward sloping.</p>
+              <ul>
+                <li>To sell more, the monopolist must lower price; to charge more, it must sell less</li>
+                <li>Contrast: a perfectly competitive firm faces a flat (horizontal) demand at the market price — it is a price taker</li>
+                <li>Choosing price and choosing quantity are equivalent decisions, linked by the inverse demand curve</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-credits">Key Formula</span>
+            </div>
+            <h3 class="card-title">Marginal Revenue for a Monopolist</h3>
+            <div class="card-desc">
+              <p>If the inverse demand curve is P = A − BQ, the marginal revenue (MR) is always steeper: MR = A − 2BQ.</p>
+              <ul>
+                <li>MR lies below the demand curve because lowering price to sell one more unit reduces revenue on all previously sold units</li>
+                <li><strong>Example:</strong> P = 11 − Q → MR = 11 − 2Q</li>
+                <li>MR can become negative (selling more actually reduces total revenue)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-credits">Principle</span>
+            </div>
+            <h3 class="card-title">The Marginal Principle</h3>
+            <div class="card-desc">
+              <p>Produce the largest quantity Q* such that MR ≥ MC, provided that profits at Q* are non-negative.</p>
+              <ul>
+                <li>If MR &gt; MC, producing one more unit adds more to revenue than to cost → increase output</li>
+                <li>If MR &lt; MC, producing that unit costs more than it earns → reduce output</li>
+                <li>The monopoly quantity Q<sub>M</sub> is where MR = MC; the monopoly price P<sub>M</sub> is read from the demand curve at Q<sub>M</sub></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-credits">Visual</span>
+            </div>
+            <h3 class="card-title">Profit as a Rectangle</h3>
+            <div class="card-desc">
+              <p>Profit = (Price − Average Total Cost) × Quantity = (P<sub>M</sub> − ATC<sub>M</sub>) × Q<sub>M</sub>.</p>
+              <ul>
+                <li>Total Revenue = P<sub>M</sub> × Q<sub>M</sub> (the green rectangle on the diagram)</li>
+                <li>Total Cost = ATC<sub>M</sub> × Q<sub>M</sub> (the red rectangle)</li>
+                <li>If ATC at Q<sub>M</sub> is below P<sub>M</sub>, the blue profit rectangle has a positive area → the monopolist is profitable</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-credits">Worked Example</span>
+            </div>
+            <h3 class="card-title">SpaceX — Profit Maximisation (TC = 3 + 2Q)</h3>
+            <div class="card-desc">
+              <p>Demand: Q = 8 − P → Inverse demand: P = 8 − Q. Total cost: TC = 3 + 2Q.</p>
+              <ul>
+                <li>MR = 8 − 2Q; MC = 2; set MR = MC → Q<sub>M</sub> = 3 satellites</li>
+                <li>P<sub>M</sub> = 8 − 3 = <strong>$5 million</strong> per launch</li>
+                <li>Profit = 5 × 3 − (3 + 6) = 15 − 9 = <strong>$6 million</strong> (positive → SpaceX should operate)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-credits">Exam Insight</span>
+            </div>
+            <h3 class="card-title">SpaceX — Role of Fixed Costs (TC = 10 + 2Q)</h3>
+            <div class="card-desc">
+              <p>Raising fixed cost to 10 does not change MR or MC, so Q<sub>M</sub> and P<sub>M</sub> remain the same — but profits turn negative.</p>
+              <ul>
+                <li>Q<sub>M</sub> = 3, P<sub>M</sub> = 5 (unchanged — marginal cost is still 2)</li>
+                <li>Profit = 5 × 3 − (10 + 6) = 15 − 16 = <strong>−$1 million</strong></li>
+                <li>Because profits are negative at the optimum, SpaceX should <em>not</em> operate; shut down and earn zero profit</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== SESSION 3: Social Cost ===== -->
+      <section class="section" aria-labelledby="s3-title">
+        <div class="section-head">
+          <h2 class="section-title" id="s3-title">Session 3 — Social Cost of Monopoly</h2>
+          <p class="section-sub">How does a monopoly market compare to perfect competition in terms of price, output, and total welfare?</p>
+        </div>
+        <div class="card-grid">
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge">Comparison</span>
+            </div>
+            <h3 class="card-title">Monopoly vs Perfect Competition</h3>
+            <div class="card-desc">
+              <p>In a perfectly competitive market, equilibrium occurs where the demand curve intersects the marginal cost curve (P* = MC). The monopolist restricts output and charges above this level.</p>
+              <ul>
+                <li>Competitive price P* = MC at quantity Q* — the efficient outcome</li>
+                <li>Monopoly price P<sub>M</sub> &gt; P* and monopoly quantity Q<sub>M</sub> &lt; Q*</li>
+                <li>Higher price and lower output are the defining inefficiencies of monopoly</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge">Welfare</span>
+            </div>
+            <h3 class="card-title">Consumer &amp; Producer Surplus Under Monopoly</h3>
+            <div class="card-desc">
+              <p>Monopoly redistributes surplus from consumers to the producer and destroys some surplus entirely.</p>
+              <ul>
+                <li><strong>Lost consumer surplus (area C+D):</strong> Transferred to the monopolist as extra producer surplus</li>
+                <li><strong>Consumer surplus remaining (area A+B):</strong> Reduced from the competitive level (A+B+C+D+E)</li>
+                <li><strong>Net effect:</strong> Monopolist gains C+D but society loses E+H — the deadweight loss</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge">Key Term</span>
+            </div>
+            <h3 class="card-title">Deadweight Loss (DWL) — Social Cost of Monopoly</h3>
+            <div class="card-desc">
+              <p>DWL is the surplus that is neither captured by consumers nor by the monopolist — it is destroyed. It represents the value of transactions that would occur under competition but are blocked by the monopolist's pricing.</p>
+              <ul>
+                <li>DWL = ½ × (P<sub>M</sub> − MC) × (Q* − Q<sub>M</sub>)</li>
+                <li>Consumers who would have bought between Q<sub>M</sub> and Q* are excluded from the market</li>
+                <li>The triangle E+H on the welfare diagram represents this irreversible loss to society</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge">Worked Example</span>
+            </div>
+            <h3 class="card-title">SpaceX — Deadweight Loss Calculation</h3>
+            <div class="card-desc">
+              <p>Demand: P = 8 − Q; MC = 2. Competitive outcome: Q* = 6, P* = 2. Monopoly outcome: Q<sub>M</sub> = 3, P<sub>M</sub> = 5.</p>
+              <ul>
+                <li>DWL = ½ × (5 − 2) × (6 − 3) = ½ × 3 × 3 = <strong>$4.5 million</strong></li>
+                <li>Three satellite launches that would have created value under competition are simply not occurring</li>
+                <li>Society loses $4.5 million in total welfare because SpaceX is a monopoly</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge">Takeaway</span>
+            </div>
+            <h3 class="card-title">Three Key Takeaways on Monopoly &amp; Welfare</h3>
+            <div class="card-desc">
+              <p>The comparison between monopoly and perfect competition yields clear conclusions about market efficiency and consumer welfare.</p>
+              <ul>
+                <li>Monopoly price &gt; competitive price — consumers always pay more</li>
+                <li>Monopoly quantity &lt; competitive quantity — fewer goods are produced and consumed</li>
+                <li>Reduced competition may also lower innovation incentives over the long run, compounding welfare losses</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== SESSION 4: Price Discrimination ===== -->
+      <section class="section" aria-labelledby="s4-title">
+        <div class="section-head">
+          <h2 class="section-title" id="s4-title">Session 4 — Price Discrimination</h2>
+          <p class="section-sub">Charging different prices to different consumers for the same product — how it works, its barriers, and its impact on profits.</p>
+        </div>
+        <div class="card-grid">
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-credits">Definition</span>
+            </div>
+            <h3 class="card-title">What is Price Discrimination?</h3>
+            <div class="card-desc">
+              <p>Price discrimination occurs when a seller charges different prices to different consumers for the same good or service, based on their willingness to pay (WTP).</p>
+              <ul>
+                <li>Consumers with higher WTP pay higher prices; those with lower WTP pay less</li>
+                <li>Requires the ability to identify and separate consumer groups</li>
+                <li>Goal: capture as much consumer surplus as possible and convert it into producer surplus</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-credits">Examples</span>
+            </div>
+            <h3 class="card-title">Real-World Examples of Price Discrimination</h3>
+            <div class="card-desc">
+              <p>Price discrimination is widespread across industries and is often disguised as customer benefit or tiered pricing.</p>
+              <ul>
+                <li><strong>Monument entry fees:</strong> Foreigners pay more than Indian citizens at Taj Mahal, Humayun's Tomb, Ajanta Caves</li>
+                <li><strong>Car discounts:</strong> First-time buyers receive discounts; loyal repeat buyers have higher WTP and pay more</li>
+                <li><strong>Enterprise software (Oracle):</strong> Larger firms are charged more for the same software license than smaller firms</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge badge-credits">Examples</span>
+            </div>
+            <h3 class="card-title">Quantity Discounts &amp; Tariff Structures</h3>
+            <div class="card-desc">
+              <p>Many pricing structures embed price discrimination without explicitly labelling it as such, using consumption volume or access fees as the screening device.</p>
+              <ul>
+                <li><strong>Quantity discounts:</strong> Price per unit falls as total quantity purchased rises</li>
+                <li><strong>Block tariffs:</strong> Electricity and telecom companies charge different rates for different usage bands</li>
+                <li><strong>Two-part tariffs:</strong> Amusement parks charge a fixed entry fee plus a per-ride charge — capturing both high and low WTP consumers</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge">Barriers</span>
+            </div>
+            <h3 class="card-title">Barriers to Price Discrimination</h3>
+            <div class="card-desc">
+              <p>Two forces work against a monopolist's ability to maintain price discrimination in practice.</p>
+              <ul>
+                <li><strong>Competition from other sellers:</strong> New entrants attracted by high profits will undercut discriminatory pricing (e.g., Indian airlines abandoned foreigner surcharges as competition grew)</li>
+                <li><strong>Arbitrage between consumers:</strong> Consumers charged a low price may resell to those charged a high price — e.g., black-market movie tickets are an arbitrage example</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge">Strategy</span>
+            </div>
+            <h3 class="card-title">Overcoming Arbitrage — Damaged Goods &amp; Social Norms</h3>
+            <div class="card-desc">
+              <p>Firms use product differentiation and psychological framing to prevent the lower-priced segment from undermining the higher-priced one.</p>
+              <ul>
+                <li><strong>Pink tax:</strong> Identical products (e.g., hair-loss medicine) are sold in gendered packaging at different prices; social norms suppress arbitrage</li>
+                <li><strong>Damaged goods (IBM LaserPrinter E, 1990):</strong> IBM added a chip to slow the printer from 10 to 5 pages/min, creating a cheaper tier without actually reducing costs</li>
+                <li>Both approaches convince high-WTP consumers they are paying for something extra</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge">Worked Example</span>
+            </div>
+            <h3 class="card-title">MyArt Software — Uniform vs Discriminatory Pricing</h3>
+            <div class="card-desc">
+              <p>MyArt has 50 professionals (WTP = $700) and 50 amateurs (WTP = $220). Marginal cost = $20.</p>
+              <ul>
+                <li><strong>Uniform price $700 (sell only to professionals):</strong> Profit = (700 − 20) × 50 = <strong>$34,000</strong></li>
+                <li><strong>Uniform price $220 (sell to all 100):</strong> Profit = (220 − 20) × 100 = <strong>$20,000</strong> → lower, so firm charges $700</li>
+                <li><strong>Price discrimination ($700 professionals, $220 amateurs):</strong> Profit = $34,000 + (220 − 20) × 50 = $34,000 + $10,000 = <strong>$44,000</strong> — highest outcome</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="badge">Takeaway</span>
+            </div>
+            <h3 class="card-title">Key Insights on Price Discrimination</h3>
+            <div class="card-desc">
+              <p>Price discrimination is a powerful but constrained strategy that allows monopolists to extract more surplus than uniform pricing permits.</p>
+              <ul>
+                <li>Price discrimination always increases the monopolist's profit above the uniform-price level</li>
+                <li>First-degree discrimination (charging each consumer their exact WTP) would eliminate all consumer surplus and all deadweight loss</li>
+                <li>Barriers — competition and arbitrage — are the main limits on how widely and completely a firm can discriminate</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </div><!-- /container -->
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> DBE Notes. All rights reserved.</span>
+      <nav aria-label="Footer navigation">
+        <a href="../../index.html" class="crumb">Home</a>
+        &nbsp;·&nbsp;
+        <a href="../../subjects.html" class="crumb">Subjects</a>
+        &nbsp;·&nbsp;
+        <a href="../../about.html" class="crumb">About</a>
+      </nav>
+      <span class="footer-sub">Principles of Micro-Economics — Module 4</span>
+    </div>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DBE Notes — IIM Bangalore</title>
+  <meta name="description" content="Premium notes for the IIM Bangalore Digital Business and Entrepreneurship program." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="DBE Notes home">
+        <span class="brand-mark">D</span>
+        <span class="brand-text">DBE Notes</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="index.html" class="nav-btn" data-nav="home">Home</a>
+        <a href="year1.html" class="nav-btn" data-nav="year1">Year 1</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="icon-btn nav-mobile-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <nav class="nav-mobile" id="mobileNav" aria-label="Mobile">
+      <a href="index.html" class="nav-btn" data-nav="home">Home</a>
+      <a href="year1.html" class="nav-btn" data-nav="year1">Year 1</a>
+    </nav>
+  </header>
+
+  <!-- ============ MAIN ============ -->
+  <main class="container">
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <span class="crumb current">Home</span>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <span class="eyebrow">IIM Bangalore · DBE Program</span>
+      <h1 class="hero-title">Premium notes, structured the way you'll actually use them.</h1>
+      <p class="hero-sub">Exam-ready notes for the Digital Business and Entrepreneurship program — organized by year, term, and subject. Built for clarity, depth, and quick revision.</p>
+      <div class="hero-cta">
+        <a href="year1.html" class="btn btn-primary">Start with Year 1
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#years" class="btn btn-ghost">Browse all years</a>
+      </div>
+    </section>
+
+    <!-- Years grid -->
+    <section class="section" id="years">
+      <div class="section-head">
+        <h2 class="section-title">Program timeline</h2>
+        <p class="section-sub">Three years. Six terms. Every subject covered.</p>
+      </div>
+
+      <div class="card-grid">
+        <a href="year1.html" class="card card-link">
+          <div class="card-top">
+            <span class="badge badge-active">Available</span>
+            <span class="card-num">01</span>
+          </div>
+          <h3 class="card-title">Year 1</h3>
+          <p class="card-desc">Foundations of business — communication, marketing, finance, statistics, and the entrepreneurial mindset.</p>
+          <span class="card-meta">3 terms · 7 subjects in Term 1</span>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <div class="card card-disabled" aria-disabled="true">
+          <div class="card-top">
+            <span class="badge">Coming soon</span>
+            <span class="card-num">02</span>
+          </div>
+          <h3 class="card-title">Year 2</h3>
+          <p class="card-desc">Advanced strategy, operations, and digital business modules. Notes will be added as the term progresses.</p>
+          <span class="card-meta">Placeholder</span>
+        </div>
+
+        <div class="card card-disabled" aria-disabled="true">
+          <div class="card-top">
+            <span class="badge">Coming soon</span>
+            <span class="card-num">03</span>
+          </div>
+          <h3 class="card-title">Year 3</h3>
+          <p class="card-desc">Capstone, electives, and final-year specializations. Stay tuned.</p>
+          <span class="card-meta">Placeholder</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> DBE Notes</span>
+      <span class="footer-sub">Made for IIM Bangalore students.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
